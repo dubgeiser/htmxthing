@@ -1,7 +1,7 @@
 {
     "require": {
         "symfony/http-kernel": "^7",
-        "symfony/routing": "^7",
+        "symfony/routing": "^8",
         "twig/twig": "^3",
         "fakerphp/faker": "^1"
     },
